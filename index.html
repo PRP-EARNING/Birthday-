@@ -16,18 +16,32 @@ body{font-family:Georgia,serif;background:linear-gradient(135deg,#ffe4ef,#f8b8d0
 .photo-frame img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:15px}
 h1{font-size:clamp(32px,8vw,55px);color:#ffe7ad;margin:25px 0 5px;text-shadow:0 3px 15px #7d2148}
 .name{font-size:clamp(55px,12vw,85px);font-weight:bold;font-style:italic;color:#ffdf8e;text-shadow:0 3px 15px #ffb2d1;margin-bottom:15px}
-.cake{font-size:85px;margin:15px;animation:float 3s infinite ease-in-out}
+.cake{
+  display:block;
+  font-size:85px;
+  margin:15px auto 25px;
+  animation:float 3s infinite ease-in-out;
+  position:relative;
+  z-index:5;
+}
 .wish{color:#ffe4a6;font-size:20px;margin:20px 0;font-style:italic}
 .message{max-width:490px;margin:20px auto;line-height:1.9;color:#fff6fa;font-size:15px;padding:0 8px}
 button{border:2px solid #fff0b5;padding:15px 22px;border-radius:40px;background:linear-gradient(90deg,#ffe6a1,#f4b94f);color:#722344;font-size:15px;font-weight:bold;cursor:pointer}
 #surprise{display:none;margin-top:25px;padding:22px 15px;border:1px solid #ffe1a1;border-radius:18px;background:#751b46;line-height:1.9}
 #surprise h2{color:#ffdf9a;margin-bottom:10px}
 .footer{color:#ffe2ae;font-size:11px;margin-top:30px;letter-spacing:2px}
-.balloon{position:fixed;bottom:-100px;font-size:35px;animation:rise 12s linear infinite;z-index:1}
+.balloon{
+  position:fixed;
+  bottom:-100px;
+  font-size:35px;
+  animation:rise 12s linear infinite;
+  z-index:9999;
+  pointer-events:none;
+}
 .balloon:nth-child(2){left:15%;animation-delay:2s}
 .balloon:nth-child(3){left:80%;animation-delay:4s}
 .balloon:nth-child(4){left:50%;animation-delay:6s}
-.balloon:nth-child(5){left:50%;animation-delay:8s}
+.balloon:nth-child(5){left:60%;animation-delay:8s}
 @keyframes rise{to{transform:translateY(-120vh) rotate(25deg)}}
 @keyframes float{50%{transform:translateY(-10px)}}
 .whatsapp-btn{display:inline-block;margin-top:20px;padding:15px 25px;border-radius:40px;background:linear-gradient(90deg,#25D366,#128C7E);color:white;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:15px;box-shadow:0 5px 20px #0003;transition:.3s}
@@ -46,7 +60,7 @@ button{border:2px solid #fff0b5;padding:15px 22px;border-radius:40px;background:
 </div>
 <h1>Happy Birthday</h1>
 <div class="name">Ada</div>
-<div class="cake">🎂</div>
+<div class="cake">💗💗</div>
 <h3>+1 Today</h3>
 <div class="wish">Today is all about you! 💗</div>
 <p class="message">May your special day be filled with endless happiness, beautiful memories, genuine love and countless reasons to smile. May this new chapter bring you greater opportunities, success, peace and blessings.</p>
