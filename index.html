@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Ada</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg,#ffe4ef,#f8b8d0,#df6c9c);
+  color: white;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 25px 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 600px;
+  padding: 25px 14px;
+  text-align: center;
+  border-radius: 28px;
+  border: 2px solid #ffe6b0;
+  background: linear-gradient(145deg,#a52d61,#d94c85,#8e2454);
+  box-shadow: 0 15px 40px #74234566;
+}
+
+.from {
+  color: #ffe5ad;
+  font-size: 25px;
+  font-style: italic;
+  margin: 12px 0 22px;
+}
+
+.small {
+  color: #ffe5ad;
+  letter-spacing: 4px;
+  font-size: 12px;
+  margin-bottom: 22px;
+}
+
+.sparkle {
+  color: #ffe8aa;
+  font-size: 25px;
+  margin: 15px;
+}
+
+.photo-frame {
+  width: 100%;
+  max-width: 520px;
+  margin: 20px auto;
+  padding: 7px;
+  background: linear-gradient(135deg,#fff0b9,#e7a83f,#fff0b9);
+  border-radius: 22px;
+  box-shadow: 0 8px 30px #5b123c66;
+  overflow: hidden;
+}
+
+.photo-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  border-radius: 15px;
+}
+
+h1 {
+  font-size: clamp(32px,8vw,55px);
+  color: #ffe7ad;
+  margin: 25px 0 5px;
+  text-shadow: 0 3px 15px #7d2148;
+}
+
+.name {
+  font-size: clamp(55px,12vw,85px);
+  font-weight: bold;
+  font-style: italic;
+  color: #ffdf8e;
+  text-shadow: 0 3px 15px #ffb2d1;
+  margin-bottom: 15px;
+}
+
+.cake {
+  font-size: 85px;
+  margin: 15px;
+  animation: float 3s infinite ease-in-out;
+}
+
+.wish {
+  color: #ffe4a6;
+  font-size: 20px;
+  margin: 20px 0;
+  font-style: italic;
+}
+
+.message {
+  max-width: 490px;
+  margin: 20px auto;
+  line-height: 1.9;
+  color: #fff6fa;
+  font-size: 15px;
+  padding: 0 8px;
+}
+
+button {
+  border: 2px solid #fff0b5;
+  padding: 15px 22px;
+  border-radius: 40px;
+  background: linear-gradient(90deg,#ffe6a1,#f4b94f);
+  color: #722344;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#surprise {
+  display: none;
+  margin-top: 25px;
+  padding: 22px 15px;
+  border: 1px solid #ffe1a1;
+  border-radius: 18px;
+  background: #751b46;
+  line-height: 1.9;
+}
+
+#surprise h2 {
+  color: #ffdf9a;
+  margin-bottom: 10px;
+}
+
+.footer {
+  color: #ffe2ae;
+  font-size: 11px;
+  margin-top: 30px;
+  letter-spacing: 2px;
+}
+
+.balloon {
+  position: fixed;
+  bottom: -100px;
+  font-size: 35px;
+  animation: rise 12s linear infinite;
+  z-index: 1;
+}
+
+.balloon:nth-child(2) {
+  left: 15%;
+  animation-delay: 2s;
+}
+.balloon:nth-child(3) {
+  left: 80%;
+  animation-delay: 4s;
+}
+.balloon:nth-child(4) {
+  left: 50%;
+  animation-delay: 6s;
+}
+.balloon:nth-child(5) {
+  left: 50%;
+  animation-delay: 8s;
+}
+@keyframes rise {
+  to { transform: translateY(-120vh) rotate(25deg); }
+}
+
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="balloon">🎉</div>
+<div class="balloon">🎂</div>
+<div class="balloon">🎂</div>
+<div class="balloon">🎊</div>
+<div class="balloon">💗</div>
+<div class="container">
+<div class="card">
+
+<div class="from">👑 From Praise</div>
+
+<div class="small">A SPECIAL CELEBRATION</div>
+
+<div class="sparkle">✦ ✧ ✦</div>
+
+<div class="photo-frame">
+<img src="birthday-ada.png" alt="Ada Birthday Picture">
+</div>
+
+<h1>Happy Birthday</h1>
+
+<div class="name">Ada</div>
+
+<div class="cake">🎂</div>
+<h3>+1 Today</h3>
+<div class="wish">
+Today is all about you! 💗
+</div>
+
+<p class="message">
+May your special day be filled with endless happiness,
+beautiful memories, genuine love and countless reasons
+to smile. May this new chapter bring you greater
+opportunities, success, peace and blessings.
+</p>
+
+<button onclick="showSurprise()">
+Open Your Birthday Surprise ✨
+</button>
+
+<div id="surprise">
+<h2>🌹 Dear Ada 🌹</h2>
+<p>
+You deserve every beautiful thing life has to offer.
+Keep shining, keep growing and never stop being amazing.
+May your dreams become reality.
+</p>
+<h2>Cheers to a beautiful new year! 🥂</h2>
+</div>
+
+<div class="footer">
+MADE WITH LOVE • CELEBRATING ADA
+</div>
+
+<h5>Sponsored by Rachardduke programmers</h5>
+<p>08134602895</p>
+</div>
+</div>
+
+<script>
+function showSurprise() {
+  const surprise = document.getElementById("surprise");
+  surprise.style.display = "block";
+  surprise.scrollIntoView({
+    behavior: "smooth",
+    block: "nearest"
+  });
+}
+</script>
+
+</body>
+</html>
